@@ -1,5 +1,12 @@
 [
   {
+    "id": "meta-models/Muse-Glimmer-1.5-30B",
+    "size": "59.6 GB",
+    "parameters": "29.8B",
+    "license": "apache-2.0",
+    "torrent": "models/meta-models/muse-glimmer-1.5-30b/Muse-Glimmer-1.5-30B.torrent"
+  },
+  {
     "id": "Qwen/Qwen4-35B-A3B",
     "size": "113.7 GB",
     "parameters": "56.8B",
@@ -7,18 +14,32 @@
     "torrent": "models/qwen/qwen4-35b-a3b/Qwen4-35B-A3B.torrent"
   },
   {
-    "id": "CohereLabs/cohere-transcribe-2.0",
-    "size": "4.3 GB",
-    "parameters": "2.1B",
+    "id": "LoyalAI/loyal-6gb",
+    "size": "6.2 GB",
+    "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/coherelabs/cohere-transcribe-2.0/cohere-transcribe-2.0.torrent"
+    "torrent": "models/loyalai/loyal-6gb/loyal-6gb.torrent"
   },
   {
-    "id": "Nanbeige/Nanbeige4.3-3B",
-    "size": "8.4 GB",
-    "parameters": "4.2B",
+    "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
+    "size": "40.7 GB",
+    "parameters": "20.4B",
     "license": "apache-2.0",
-    "torrent": "models/nanbeige/nanbeige4.3-3b/Nanbeige4.3-3B.torrent"
+    "torrent": "models/generalreasoning/relic-y2k-20b-chat/Relic-Y2K-20B-Chat.torrent"
+  },
+  {
+    "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+    "size": "19.2 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/meta-models/muse-glimmer-1.5-30b-gguf/Muse-Glimmer-1.5-30B-GGUF.torrent"
+  },
+  {
+    "id": "SteelmanLabs/Dexter-1-0.8B",
+    "size": "4.5 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/steelmanlabs/dexter-1-0.8b/Dexter-1-0.8B.torrent"
   },
   {
     "id": "baidu/Unlimited-SVG",
@@ -49,6 +70,13 @@
     "torrent": "models/thinkingmachines/inkling-2-mini/Inkling-2-Mini.torrent"
   },
   {
+    "id": "CohereLabs/cohere-transcribe-2.0",
+    "size": "4.3 GB",
+    "parameters": "2.1B",
+    "license": "apache-2.0",
+    "torrent": "models/coherelabs/cohere-transcribe-2.0/cohere-transcribe-2.0.torrent"
+  },
+  {
     "id": "jesdga/Qwen4-35B-A3B-Basalt",
     "size": "96.3 GB",
     "parameters": "",
@@ -56,46 +84,39 @@
     "torrent": "models/jesdga/qwen4-35b-a3b-basalt/Qwen4-35B-A3B-Basalt.torrent"
   },
   {
-    "id": "Cactus-Compute/mirage",
-    "size": "238.6 MB",
-    "parameters": "",
+    "id": "Nanbeige/Nanbeige4.3-3B",
+    "size": "8.4 GB",
+    "parameters": "4.2B",
     "license": "apache-2.0",
-    "torrent": "models/cactus-compute/mirage/mirage.torrent"
+    "torrent": "models/nanbeige/nanbeige4.3-3b/Nanbeige4.3-3B.torrent"
   },
   {
-    "id": "openbmb/MiniCPM5-15B-A2.5B",
-    "size": "30 GB",
-    "parameters": "15B",
-    "license": "apache-2.0",
-    "torrent": "models/openbmb/minicpm5-15b-a2.5b/MiniCPM5-15B-A2.5B.torrent"
-  },
-  {
-    "id": "Qwen/Qwen4-35B-A3B-FP8",
-    "size": "60.2 GB",
+    "id": "Cloudflare/clef-2",
+    "size": "113.9 GB",
     "parameters": "56.8B",
     "license": "apache-2.0",
-    "torrent": "models/qwen/qwen4-35b-a3b-fp8/Qwen4-35B-A3B-FP8.torrent"
+    "torrent": "models/cloudflare/clef-2/clef-2.torrent"
   },
   {
-    "id": "ibm-granite/granite-docling-v2-2b",
-    "size": "5.4 GB",
-    "parameters": "2.7B",
+    "id": "thinkingmachines/Inkling-2-Mini-Base",
+    "size": "19.6 GB",
+    "parameters": "26.4B",
     "license": "apache-2.0",
-    "torrent": "models/ibm-granite/granite-docling-v2-2b/granite-docling-v2-2b.torrent"
+    "torrent": "models/thinkingmachines/inkling-2-mini-base/Inkling-2-Mini-Base.torrent"
   },
   {
-    "id": "google/cellgemma-e4b",
-    "size": "15.6 GB",
-    "parameters": "7.7B",
+    "id": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+    "size": "115.1 GB",
+    "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/google/cellgemma-e4b/cellgemma-e4b.torrent"
+    "torrent": "models/ego-ai/gemma-4-31b-persona-voice-gguf/Gemma-4-31B-Persona-Voice-GGUF.torrent"
   },
   {
-    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-    "size": "8.1 GB",
-    "parameters": "4B",
-    "license": "mit",
-    "torrent": "models/kandinskylab/kandinsky-imagesr-2.0/Kandinsky-ImageSR-2.0.torrent"
+    "id": "meta-models/Muse-Glimmer-30B",
+    "size": "59.6 GB",
+    "parameters": "29.8B",
+    "license": "apache-2.0",
+    "torrent": "models/meta-models/muse-glimmer-30b/Muse-Glimmer-30B.torrent"
   },
   {
     "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
@@ -105,6 +126,13 @@
     "torrent": "models/prism-ml/ternary-bonsai-2.5-27b-gguf/Ternary-Bonsai-2.5-27B-GGUF.torrent"
   },
   {
+    "id": "Qwen/Qwen4-35B-A3B-FP8",
+    "size": "60.2 GB",
+    "parameters": "56.8B",
+    "license": "apache-2.0",
+    "torrent": "models/qwen/qwen4-35b-a3b-fp8/Qwen4-35B-A3B-FP8.torrent"
+  },
+  {
     "id": "Qwen/Qwen3.8-27B",
     "size": "55.6 GB",
     "parameters": "27.8B",
@@ -112,11 +140,11 @@
     "torrent": "models/qwen/qwen3.8-27b/Qwen3.8-27B.torrent"
   },
   {
-    "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
-    "size": "42.6 GB",
-    "parameters": "",
+    "id": "openbmb/MiniCPM5-15B-A2.5B",
+    "size": "30 GB",
+    "parameters": "15B",
     "license": "apache-2.0",
-    "torrent": "models/ista-daslab/inkling-2-mini-gsq-rco-gguf/Inkling-2-Mini-GSQ-RCO-GGUF.torrent"
+    "torrent": "models/openbmb/minicpm5-15b-a2.5b/MiniCPM5-15B-A2.5B.torrent"
   },
   {
     "id": "google/embeddinggemma-2",
@@ -126,6 +154,27 @@
     "torrent": "models/google/embeddinggemma-2/embeddinggemma-2.torrent"
   },
   {
+    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "size": "8.1 GB",
+    "parameters": "4B",
+    "license": "mit",
+    "torrent": "models/kandinskylab/kandinsky-imagesr-2.0/Kandinsky-ImageSR-2.0.torrent"
+  },
+  {
+    "id": "baidu/Unlimited-OCR",
+    "size": "13.5 GB",
+    "parameters": "3.3B",
+    "license": "mit",
+    "torrent": "models/baidu/unlimited-ocr/Unlimited-OCR.torrent"
+  },
+  {
+    "id": "Comfy-Org/Direct3D-v3",
+    "size": "27.1 GB",
+    "parameters": "",
+    "license": "mit",
+    "torrent": "models/comfy-org/direct3d-v3/Direct3D-v3.torrent"
+  },
+  {
     "id": "sentence-transformers/all-MiniLM-L6-v2",
     "size": "976.9 MB",
     "parameters": "22.7M",
@@ -133,25 +182,25 @@
     "torrent": "models/sentence-transformers/all-minilm-l6-v2/all-MiniLM-L6-v2.torrent"
   },
   {
-    "id": "inclusionAI/Ming-Image-0.2-Design",
-    "size": "52.9 GB",
-    "parameters": "",
-    "license": "mit",
-    "torrent": "models/inclusionai/ming-image-0.2-design/Ming-Image-0.2-Design.torrent"
+    "id": "google/cellgemma-e4b",
+    "size": "15.6 GB",
+    "parameters": "7.7B",
+    "license": "apache-2.0",
+    "torrent": "models/google/cellgemma-e4b/cellgemma-e4b.torrent"
   },
   {
-    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-    "size": "222.2 GB",
+    "id": "Cactus-Compute/mirage",
+    "size": "238.6 MB",
     "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/atomicchat/inkling-2-mini-uncensored-gguf/Inkling-2-Mini-Uncensored-GGUF.torrent"
+    "torrent": "models/cactus-compute/mirage/mirage.torrent"
   },
   {
-    "id": "convaiinnovations/laya",
-    "size": "2.4 GB",
-    "parameters": "421.3M",
+    "id": "ibm-granite/granite-docling-v2-2b",
+    "size": "5.4 GB",
+    "parameters": "2.7B",
     "license": "apache-2.0",
-    "torrent": "models/convaiinnovations/laya/laya.torrent"
+    "torrent": "models/ibm-granite/granite-docling-v2-2b/granite-docling-v2-2b.torrent"
   },
   {
     "id": "Comfy-Org/MOSS-Image",
@@ -168,32 +217,18 @@
     "torrent": "models/higurashi-ai/haru-4b/Haru-4B.torrent"
   },
   {
-    "id": "Nanbeige/Nanbeige4.3-33B",
-    "size": "66.3 GB",
-    "parameters": "33.1B",
+    "id": "convaiinnovations/laya",
+    "size": "2.4 GB",
+    "parameters": "421.3M",
     "license": "apache-2.0",
-    "torrent": "models/nanbeige/nanbeige4.3-33b/Nanbeige4.3-33B.torrent"
+    "torrent": "models/convaiinnovations/laya/laya.torrent"
   },
   {
-    "id": "baidu/Unlimited-OCR-2",
-    "size": "6.9 GB",
-    "parameters": "3.3B",
-    "license": "mit",
-    "torrent": "models/baidu/unlimited-ocr-2/Unlimited-OCR-2.torrent"
-  },
-  {
-    "id": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
-    "size": "54 GB",
+    "id": "lightx2v/Minimax-h3-Turbo",
+    "size": "75.8 GB",
     "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/atomicchat/qwen-image-2.1-turbo-uncensored-gguf/Qwen-Image-2.1-Turbo-Uncensored-GGUF.torrent"
-  },
-  {
-    "id": "WarmBloodAban/Minimax-h3_Singularity",
-    "size": "188.1 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/warmbloodaban/minimax-h3_singularity/Minimax-h3_Singularity.torrent"
+    "license": "other",
+    "torrent": "models/lightx2v/minimax-h3-turbo/Minimax-h3-Turbo.torrent"
   },
   {
     "id": "ornith-ai/Ornith-1.5-9B-GGUF",
@@ -203,29 +238,50 @@
     "torrent": "models/ornith-ai/ornith-1.5-9b-gguf/Ornith-1.5-9B-GGUF.torrent"
   },
   {
-    "id": "speridlabs/idol",
-    "size": "3.1 GB",
-    "parameters": "",
+    "id": "OpenMOSS-Team/MOSS-Image-SFT",
+    "size": "27.2 GB",
+    "parameters": "5.1B",
     "license": "apache-2.0",
-    "torrent": "models/speridlabs/idol/idol.torrent"
+    "torrent": "models/openmoss-team/moss-image-sft/MOSS-Image-SFT.torrent"
   },
   {
-    "id": "XHToken/Spark-X2.6-4B",
-    "size": "8.2 GB",
-    "parameters": "4.1B",
-    "license": "apache-2.0",
-    "torrent": "models/xhtoken/spark-x2.6-4b/Spark-X2.6-4B.torrent"
-  },
-  {
-    "id": "Cactus-Compute/whistle",
-    "size": "458.2 MB",
+    "id": "AtomicChat/Qwen-Image-2.1-Turbo-Uncensored-GGUF",
+    "size": "54 GB",
     "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/cactus-compute/whistle/whistle.torrent"
+    "torrent": "models/atomicchat/qwen-image-2.1-turbo-uncensored-gguf/Qwen-Image-2.1-Turbo-Uncensored-GGUF.torrent"
+  },
+  {
+    "id": "inclusionAI/Ming-Image-0.2-Design",
+    "size": "52.9 GB",
+    "parameters": "",
+    "license": "mit",
+    "torrent": "models/inclusionai/ming-image-0.2-design/Ming-Image-0.2-Design.torrent"
+  },
+  {
+    "id": "Zyphra/ZONOS3-Mini",
+    "size": "32.7 GB",
+    "parameters": "897.5M",
+    "license": "apache-2.0",
+    "torrent": "models/zyphra/zonos3-mini/ZONOS3-Mini.torrent"
+  },
+  {
+    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+    "size": "222.2 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/atomicchat/inkling-2-mini-uncensored-gguf/Inkling-2-Mini-Uncensored-GGUF.torrent"
+  },
+  {
+    "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "size": "42.6 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/ista-daslab/inkling-2-mini-gsq-rco-gguf/Inkling-2-Mini-GSQ-RCO-GGUF.torrent"
   },
   {
     "id": "Alissonerdx/Minimax-H3-ComfyUI",
-    "size": "26.9 GB",
+    "size": "27.1 GB",
     "parameters": "",
     "license": "other",
     "torrent": "models/alissonerdx/minimax-h3-comfyui/Minimax-H3-ComfyUI.torrent"
@@ -238,60 +294,18 @@
     "torrent": "models/lodestones/kromoss/Kromoss.torrent"
   },
   {
-    "id": "OpenMOSS-Team/MOSS-Image-SFT",
-    "size": "27.2 GB",
-    "parameters": "5.1B",
+    "id": "XHToken/Spark-X2.6-4B",
+    "size": "8.2 GB",
+    "parameters": "4.1B",
     "license": "apache-2.0",
-    "torrent": "models/openmoss-team/moss-image-sft/MOSS-Image-SFT.torrent"
+    "torrent": "models/xhtoken/spark-x2.6-4b/Spark-X2.6-4B.torrent"
   },
   {
-    "id": "openai-community/gpt2",
-    "size": "5.6 GB",
-    "parameters": "137M",
-    "license": "mit",
-    "torrent": "models/openai-community/gpt2/gpt2.torrent"
-  },
-  {
-    "id": "peculiar-ragdoll/Qwen-Sharp-Chat-Templates",
-    "size": "4.4 MB",
+    "id": "WarmBloodAban/Minimax-h3_Singularity",
+    "size": "188.1 GB",
     "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/peculiar-ragdoll/qwen-sharp-chat-templates/Qwen-Sharp-Chat-Templates.torrent"
-  },
-  {
-    "id": "Cloudflare/clef",
-    "size": "55 GB",
-    "parameters": "27.4B",
-    "license": "apache-2.0",
-    "torrent": "models/cloudflare/clef/clef.torrent"
-  },
-  {
-    "id": "meituan-longcat/LongCat-Video-Avatar-1.6",
-    "size": "77.6 GB",
-    "parameters": "",
-    "license": "mit",
-    "torrent": "models/meituan-longcat/longcat-video-avatar-1.6/LongCat-Video-Avatar-1.6.torrent"
-  },
-  {
-    "id": "Zyphra/ZONOS3-Mini",
-    "size": "30.9 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/zyphra/zonos3-mini/ZONOS3-Mini.torrent"
-  },
-  {
-    "id": "baidu/Unlimited-OCR",
-    "size": "13.5 GB",
-    "parameters": "3.3B",
-    "license": "mit",
-    "torrent": "models/baidu/unlimited-ocr/Unlimited-OCR.torrent"
-  },
-  {
-    "id": "inworld/voice-isolator",
-    "size": "489.1 MB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/inworld/voice-isolator/voice-isolator.torrent"
+    "torrent": "models/warmbloodaban/minimax-h3_singularity/Minimax-h3_Singularity.torrent"
   },
   {
     "id": "HauhauCS/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced",
@@ -301,46 +315,39 @@
     "torrent": "models/hauhaucs/gemma4-12b-qat-uncensored-hauhaucs-balanced/Gemma4-12B-QAT-Uncensored-HauhauCS-Balanced.torrent"
   },
   {
-    "id": "openbmb/MiniCPM5-2B-GGUF",
-    "size": "9.3 GB",
+    "id": "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
+    "size": "18.8 GB",
+    "parameters": "9.4B",
+    "license": "mit",
+    "torrent": "models/xiaomimimo/mimo-v2.6-distill-qwen-9b/MiMo-V2.6-Distill-Qwen-9B.torrent"
+  },
+  {
+    "id": "baidu/Unlimited-OCR-2",
+    "size": "6.9 GB",
+    "parameters": "3.3B",
+    "license": "mit",
+    "torrent": "models/baidu/unlimited-ocr-2/Unlimited-OCR-2.torrent"
+  },
+  {
+    "id": "openai-community/gpt2",
+    "size": "5.6 GB",
+    "parameters": "137M",
+    "license": "mit",
+    "torrent": "models/openai-community/gpt2/gpt2.torrent"
+  },
+  {
+    "id": "speridlabs/idol",
+    "size": "3.1 GB",
     "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/openbmb/minicpm5-2b-gguf/MiniCPM5-2B-GGUF.torrent"
+    "torrent": "models/speridlabs/idol/idol.torrent"
   },
   {
-    "id": "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF",
-    "size": "81.4 GB",
+    "id": "meituan-longcat/LongCat-Video-Avatar-1.6",
+    "size": "77.6 GB",
     "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/ista-daslab/qwen3.8-27b-gsq-rco-gguf/Qwen3.8-27B-GSQ-RCO-GGUF.torrent"
-  },
-  {
-    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
-    "size": "659.8 MB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/harness-hub/qwen3.8-27b-pi-adapted/Qwen3.8-27B-pi-adapted.torrent"
-  },
-  {
-    "id": "meta-models/Muse-Glimmer-30B",
-    "size": "59.6 GB",
-    "parameters": "29.8B",
-    "license": "apache-2.0",
-    "torrent": "models/meta-models/muse-glimmer-30b/Muse-Glimmer-30B.torrent"
-  },
-  {
-    "id": "strata-engine/Inkling-2-Mini-Strata",
-    "size": "64.8 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/strata-engine/inkling-2-mini-strata/Inkling-2-Mini-Strata.torrent"
-  },
-  {
-    "id": "RadixArk/DaisyRose-27B",
-    "size": "55.6 GB",
-    "parameters": "27.8B",
-    "license": "apache-2.0",
-    "torrent": "models/radixark/daisyrose-27b/DaisyRose-27B.torrent"
+    "license": "mit",
+    "torrent": "models/meituan-longcat/longcat-video-avatar-1.6/LongCat-Video-Avatar-1.6.torrent"
   },
   {
     "id": "OpenMOSS-Team/MOSS-Image-Base",
@@ -350,270 +357,11 @@
     "torrent": "models/openmoss-team/moss-image-base/MOSS-Image-Base.torrent"
   },
   {
-    "id": "Qwen/Qwen3.8-27B-FP8",
-    "size": "30.9 GB",
-    "parameters": "27.8B",
-    "license": "apache-2.0",
-    "torrent": "models/qwen/qwen3.8-27b-fp8/Qwen3.8-27B-FP8.torrent"
-  },
-  {
-    "id": "lightx2v/Minimax-h3-Turbo",
-    "size": "75.8 GB",
-    "parameters": "",
-    "license": "other",
-    "torrent": "models/lightx2v/minimax-h3-turbo/Minimax-h3-Turbo.torrent"
-  },
-  {
-    "id": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
-    "size": "38.1 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/yuxinlu1/gemma-4-12b-agentic-fable5-composer2.5-v2-3.5x-tau2-gguf/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF.torrent"
-  },
-  {
-    "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
-    "size": "55.6 GB",
-    "parameters": "27.8B",
-    "license": "apache-2.0",
-    "torrent": "models/huihui-ai/huihui-qwen3.8-27b-abliterated/Huihui-Qwen3.8-27B-abliterated.torrent"
-  },
-  {
-    "id": "openbmb/MiniCPM5-2B",
-    "size": "5 GB",
-    "parameters": "2.5B",
-    "license": "apache-2.0",
-    "torrent": "models/openbmb/minicpm5-2b/MiniCPM5-2B.torrent"
-  },
-  {
-    "id": "Cloudflare/clef-flash",
-    "size": "19.1 GB",
-    "parameters": "9.4B",
-    "license": "apache-2.0",
-    "torrent": "models/cloudflare/clef-flash/clef-flash.torrent"
-  },
-  {
-    "id": "n4ze3m/tiny-voca",
-    "size": "112.9 MB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/n4ze3m/tiny-voca/tiny-voca.torrent"
-  },
-  {
-    "id": "IFM/PAN2",
-    "size": "86.2 GB",
-    "parameters": "29.2B",
-    "license": "apache-2.0",
-    "torrent": "models/ifm/pan2/PAN2.torrent"
-  },
-  {
-    "id": "ornith-ai/Ornith-1.5-35B-A3B",
-    "size": "71.9 GB",
-    "parameters": "36B",
-    "license": "mit",
-    "torrent": "models/ornith-ai/ornith-1.5-35b-a3b/Ornith-1.5-35B-A3B.torrent"
-  },
-  {
-    "id": "larryvrh/MiniMax-H3-Turbo-Lora",
-    "size": "112.3 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/larryvrh/minimax-h3-turbo-lora/MiniMax-H3-Turbo-Lora.torrent"
-  },
-  {
-    "id": "Contrastive-LM/CLM-v0.1-8B",
-    "size": "75.8 MB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/contrastive-lm/clm-v0.1-8b/CLM-v0.1-8B.torrent"
-  },
-  {
-    "id": "ccore/Qwen3.5-4B-GLB-3D-Coder",
-    "size": "25.4 GB",
-    "parameters": "4.5B",
-    "license": "apache-2.0",
-    "torrent": "models/ccore/qwen3.5-4b-glb-3d-coder/Qwen3.5-4B-GLB-3D-Coder.torrent"
-  },
-  {
-    "id": "jialinyyzz/humanizer",
-    "size": "87.6 GB",
-    "parameters": "12B",
-    "license": "apache-2.0",
-    "torrent": "models/jialinyyzz/humanizer/humanizer.torrent"
-  },
-  {
-    "id": "ethanfel/Qwen3-VL-32B-Ultra-Heretic-H3-ComfyUI-INT8-ConvRot",
-    "size": "128.9 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/ethanfel/qwen3-vl-32b-ultra-heretic-minimax-h3-comfyui-int8-convrot/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-ComfyUI-INT8-ConvRot.torrent"
-  },
-  {
-    "id": "NousResearch/Arete-27B",
-    "size": "54.7 GB",
-    "parameters": "27.4B",
-    "license": "apache-2.0",
-    "torrent": "models/nousresearch/arete-27b/Arete-27B.torrent"
-  },
-  {
-    "id": "froggeric/Qwen-Fixed-Chat-Templates",
-    "size": "1.3 MB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/froggeric/qwen-fixed-chat-templates/Qwen-Fixed-Chat-Templates.torrent"
-  },
-  {
-    "id": "ccore/Qwen3.5-4B-3D-Coder",
-    "size": "17 GB",
-    "parameters": "4.5B",
-    "license": "apache-2.0",
-    "torrent": "models/ccore/qwen3.5-4b-3d-coder/Qwen3.5-4B-3D-Coder.torrent"
-  },
-  {
-    "id": "RecursiveSI/flint",
-    "size": "79.6 GB",
-    "parameters": "39.8B",
-    "license": "apache-2.0",
-    "torrent": "models/recursivesi/flint/flint.torrent"
-  },
-  {
-    "id": "canberkkkkkk/ema-lightning",
-    "size": "36.9 MB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/canberkkkkkk/ema-lightning/ema-lightning.torrent"
-  },
-  {
-    "id": "XiaomiMiMo/MiMo-V2.6-Distill-Qwen-9B",
-    "size": "18.8 GB",
-    "parameters": "9.4B",
-    "license": "mit",
-    "torrent": "models/xiaomimimo/mimo-v2.6-distill-qwen-9b/MiMo-V2.6-Distill-Qwen-9B.torrent"
-  },
-  {
     "id": "prism-ml/Ternary-Bonsai-2-27B-gguf",
     "size": "76.1 GB",
     "parameters": "",
     "license": "apache-2.0",
     "torrent": "models/prism-ml/ternary-bonsai-2-27b-gguf/Ternary-Bonsai-2-27B-gguf.torrent"
-  },
-  {
-    "id": "Nanbeige/Nanbeige4.2-3B",
-    "size": "8.4 GB",
-    "parameters": "4.2B",
-    "license": "apache-2.0",
-    "torrent": "models/nanbeige/nanbeige4.2-3b/Nanbeige4.2-3B.torrent"
-  },
-  {
-    "id": "yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF",
-    "size": "40.8 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/yuxinlu1/gemma-4-12b-coder-fable5-composer2.5-v1-gguf/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF.torrent"
-  },
-  {
-    "id": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
-    "size": "1.8 GB",
-    "parameters": "908.5M",
-    "license": "apache-2.0",
-    "torrent": "models/openmoss-team/moss-transcribe-diarize/MOSS-Transcribe-Diarize.torrent"
-  },
-  {
-    "id": "inclusionAI/Ling-3.0-tiny",
-    "size": "15.8 GB",
-    "parameters": "7.9B",
-    "license": "mit",
-    "torrent": "models/inclusionai/ling-3.0-tiny/Ling-3.0-tiny.torrent"
-  },
-  {
-    "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
-    "size": "26.3 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/nari-labs/qwen3.8-27b-nariq-gguf/Qwen3.8-27B-NariQ-GGUF.torrent"
-  },
-  {
-    "id": "meta-models/Muse-Glimmer-30B-GGUF",
-    "size": "39.4 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/meta-models/muse-glimmer-30b-gguf/Muse-Glimmer-30B-GGUF.torrent"
-  },
-  {
-    "id": "fastino/GLiNER2.5-Decide",
-    "size": "2 GB",
-    "parameters": "486.4M",
-    "license": "apache-2.0",
-    "torrent": "models/fastino/gliner2.5-decide/GLiNER2.5-Decide.torrent"
-  },
-  {
-    "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
-    "size": "115.6 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/mradermacher/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic-i1-gguf/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF.torrent"
-  },
-  {
-    "id": "Edge0/Audio8-TTS-Realistic-Air",
-    "size": "6.3 GB",
-    "parameters": "601.2M",
-    "license": "apache-2.0",
-    "torrent": "models/edge0/audio8-tts-realistic-air/Audio8-TTS-Realistic-Air.torrent"
-  },
-  {
-    "id": "mistralai/Shieldstral-1.0-3B",
-    "size": "15.4 GB",
-    "parameters": "3.8B",
-    "license": "apache-2.0",
-    "torrent": "models/mistralai/shieldstral-1.0-3b/Shieldstral-1.0-3B.torrent"
-  },
-  {
-    "id": "google-bert/bert-base-uncased",
-    "size": "3.5 GB",
-    "parameters": "110.1M",
-    "license": "apache-2.0",
-    "torrent": "models/google-bert/bert-base-uncased/bert-base-uncased.torrent"
-  },
-  {
-    "id": "prism-ml/Bonsai-27B-mlx-1bit",
-    "size": "5.2 GB",
-    "parameters": "1.7B",
-    "license": "apache-2.0",
-    "torrent": "models/prism-ml/bonsai-27b-mlx-1bit/Bonsai-27B-mlx-1bit.torrent"
-  },
-  {
-    "id": "drbaph/MiniMax-H3-Turbo-Lora-ComfyUI",
-    "size": "30.2 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/drbaph/minimax-h3-turbo-lora-comfyui/MiniMax-H3-Turbo-Lora-ComfyUI.torrent"
-  },
-  {
-    "id": "nvidia/Qwen3.6-35B-A3B-NVFP4",
-    "size": "23.5 GB",
-    "parameters": "18.7B",
-    "license": "apache-2.0",
-    "torrent": "models/nvidia/qwen3.6-35b-a3b-nvfp4/Qwen3.6-35B-A3B-NVFP4.torrent"
-  },
-  {
-    "id": "HuggingFaceBio/Carbon-X",
-    "size": "29.7 GB",
-    "parameters": "14.8B",
-    "license": "apache-2.0",
-    "torrent": "models/huggingfacebio/carbon-x/Carbon-X.torrent"
-  },
-  {
-    "id": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M",
-    "size": "18.8 GB",
-    "parameters": "9.4B",
-    "license": "apache-2.0",
-    "torrent": "models/empero-ai/qwythos-9b-claude-mythos-5-1m/Qwythos-9B-Claude-Mythos-5-1M.torrent"
-  },
-  {
-    "id": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF",
-    "size": "96.2 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/empero-ai/qwythos-9b-claude-mythos-5-1m-gguf/Qwythos-9B-Claude-Mythos-5-1M-GGUF.torrent"
   },
   {
     "id": "orcarouter/Qwen3.8-27B-Uncensored-MLX",
@@ -623,53 +371,53 @@
     "torrent": "models/orcarouter/qwen3.8-27b-uncensored-mlx/Qwen3.8-27B-Uncensored-MLX.torrent"
   },
   {
-    "id": "xiaomi-research/Xiaomi-OCR-0",
+    "id": "OpenMOSS-Team/MOSS-Transcribe-Diarize",
     "size": "1.8 GB",
-    "parameters": "873.4M",
+    "parameters": "908.5M",
     "license": "apache-2.0",
-    "torrent": "models/xiaomi-research/xiaomi-ocr-0/Xiaomi-OCR-0.torrent"
+    "torrent": "models/openmoss-team/moss-transcribe-diarize/MOSS-Transcribe-Diarize.torrent"
   },
   {
-    "id": "mistralai/Leanstral-1.5-119B-A6B",
-    "size": "121 GB",
+    "id": "froggeric/Qwen-Fixed-Chat-Templates",
+    "size": "1.5 MB",
     "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/mistralai/leanstral-1.5-119b-a6b/Leanstral-1.5-119B-A6B.torrent"
+    "torrent": "models/froggeric/qwen-fixed-chat-templates/Qwen-Fixed-Chat-Templates.torrent"
   },
   {
-    "id": "ornith-ai/Ornith-1.0-35B",
-    "size": "70.3 GB",
-    "parameters": "664.9K",
-    "license": "mit",
-    "torrent": "models/deepreinforce-ai/ornith-1.0-35b/Ornith-1.0-35B.torrent"
-  },
-  {
-    "id": "tencent/AuK",
-    "size": "6.8 GB",
+    "id": "peculiar-ragdoll/Qwen-Sharp-Chat-Templates",
+    "size": "4.4 MB",
     "parameters": "",
-    "license": "mit",
-    "torrent": "models/tencent/auk/AuK.torrent"
-  },
-  {
-    "id": "sensenova/SenseNova-Loop-9B",
-    "size": "19.4 GB",
-    "parameters": "9.7B",
     "license": "apache-2.0",
-    "torrent": "models/sensenova/sensenova-loop-9b/SenseNova-Loop-9B.torrent"
+    "torrent": "models/peculiar-ragdoll/qwen-sharp-chat-templates/Qwen-Sharp-Chat-Templates.torrent"
   },
   {
-    "id": "microsoft/Mage-VL",
-    "size": "10.8 GB",
-    "parameters": "4.7B",
+    "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated",
+    "size": "55.6 GB",
+    "parameters": "27.8B",
     "license": "apache-2.0",
-    "torrent": "models/microsoft/mage-vl/Mage-VL.torrent"
+    "torrent": "models/huihui-ai/huihui-qwen3.8-27b-abliterated/Huihui-Qwen3.8-27B-abliterated.torrent"
   },
   {
-    "id": "ornith-ai/Ornith-1.5-9B",
-    "size": "19.3 GB",
-    "parameters": "9.7B",
-    "license": "mit",
-    "torrent": "models/ornith-ai/ornith-1.5-9b/Ornith-1.5-9B.torrent"
+    "id": "ISTA-DASLab/Qwen3.8-27B-GSQ-RCO-GGUF",
+    "size": "81.4 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/ista-daslab/qwen3.8-27b-gsq-rco-gguf/Qwen3.8-27B-GSQ-RCO-GGUF.torrent"
+  },
+  {
+    "id": "larryvrh/MiniMax-H3-Turbo-Lora",
+    "size": "112.3 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/larryvrh/minimax-h3-turbo-lora/MiniMax-H3-Turbo-Lora.torrent"
+  },
+  {
+    "id": "meta-models/Muse-Glimmer-30B-GGUF",
+    "size": "39.4 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/meta-models/muse-glimmer-30b-gguf/Muse-Glimmer-30B-GGUF.torrent"
   },
   {
     "id": "convaiinnovations/laya-multilingual",
@@ -679,32 +427,116 @@
     "torrent": "models/convaiinnovations/laya-multilingual/laya-multilingual.torrent"
   },
   {
-    "id": "IFM/K2-Horizon-MoVA-36B-A4B",
-    "size": "74.9 GB",
-    "parameters": "37.4B",
+    "id": "jialinyyzz/humanizer",
+    "size": "87.6 GB",
+    "parameters": "12B",
     "license": "apache-2.0",
-    "torrent": "models/ifm/k2-horizon-mova-36b-a4b/K2-Horizon-MoVA-36B-A4B.torrent"
+    "torrent": "models/jialinyyzz/humanizer/humanizer.torrent"
   },
   {
-    "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+    "id": "ccore/Qwen3.5-4B-3D-Coder",
+    "size": "17 GB",
+    "parameters": "4.5B",
+    "license": "apache-2.0",
+    "torrent": "models/ccore/qwen3.5-4b-3d-coder/Qwen3.5-4B-3D-Coder.torrent"
+  },
+  {
+    "id": "ornith-ai/Ornith-1.5-9B",
     "size": "19.3 GB",
-    "parameters": "9.4B",
-    "license": "apache-2.0",
-    "torrent": "models/xtools-at/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.torrent"
+    "parameters": "9.7B",
+    "license": "mit",
+    "torrent": "models/ornith-ai/ornith-1.5-9b/Ornith-1.5-9B.torrent"
   },
   {
-    "id": "z-lab/Qwen3.8-27B-DFlash2",
-    "size": "3.8 GB",
-    "parameters": "1.9B",
+    "id": "Cloudflare/clef",
+    "size": "55 GB",
+    "parameters": "27.4B",
     "license": "apache-2.0",
-    "torrent": "models/z-lab/qwen3.8-27b-dflash2/Qwen3.8-27B-DFlash2.torrent"
+    "torrent": "models/cloudflare/clef/clef.torrent"
   },
   {
-    "id": "openbmb/MiniCPM-RobotManip",
-    "size": "3.6 GB",
-    "parameters": "1.5B",
+    "id": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M-GGUF",
+    "size": "96.2 GB",
+    "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/openbmb/minicpm-robotmanip/MiniCPM-RobotManip.torrent"
+    "torrent": "models/empero-ai/qwythos-9b-claude-mythos-5-1m-gguf/Qwythos-9B-Claude-Mythos-5-1M-GGUF.torrent"
+  },
+  {
+    "id": "Nanbeige/Nanbeige4.2-3B",
+    "size": "8.4 GB",
+    "parameters": "4.2B",
+    "license": "apache-2.0",
+    "torrent": "models/nanbeige/nanbeige4.2-3b/Nanbeige4.2-3B.torrent"
+  },
+  {
+    "id": "Nanbeige/Nanbeige4.3-33B",
+    "size": "66.3 GB",
+    "parameters": "33.1B",
+    "license": "apache-2.0",
+    "torrent": "models/nanbeige/nanbeige4.3-33b/Nanbeige4.3-33B.torrent"
+  },
+  {
+    "id": "LoyalAI/Underdog-Saluki-27B-1.0",
+    "size": "9.5 GB",
+    "parameters": "",
+    "license": "cc-by-nc-4.0",
+    "torrent": "models/conwayresearch/underdog-saluki-27b-1.0/Underdog-Saluki-27B-1.0.torrent"
+  },
+  {
+    "id": "yuxinlu1/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF",
+    "size": "38.1 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/yuxinlu1/gemma-4-12b-agentic-fable5-composer2.5-v2-3.5x-tau2-gguf/gemma-4-12B-agentic-fable5-composer2.5-v2-3.5x-tau2-GGUF.torrent"
+  },
+  {
+    "id": "strata-engine/Inkling-2-Mini-Strata",
+    "size": "64.8 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/strata-engine/inkling-2-mini-strata/Inkling-2-Mini-Strata.torrent"
+  },
+  {
+    "id": "canberkkkkkk/ema-lightning",
+    "size": "36.9 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/canberkkkkkk/ema-lightning/ema-lightning.torrent"
+  },
+  {
+    "id": "ccore/Qwen3.5-4B-GLB-3D-Coder",
+    "size": "25.4 GB",
+    "parameters": "4.5B",
+    "license": "apache-2.0",
+    "torrent": "models/ccore/qwen3.5-4b-glb-3d-coder/Qwen3.5-4B-GLB-3D-Coder.torrent"
+  },
+  {
+    "id": "Edge0/Audio8-TTS-Realistic-Air",
+    "size": "6.3 GB",
+    "parameters": "601.2M",
+    "license": "apache-2.0",
+    "torrent": "models/edge0/audio8-tts-realistic-air/Audio8-TTS-Realistic-Air.torrent"
+  },
+  {
+    "id": "inworld/voice-isolator",
+    "size": "489.1 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/inworld/voice-isolator/voice-isolator.torrent"
+  },
+  {
+    "id": "RecursiveSI/flint",
+    "size": "79.6 GB",
+    "parameters": "39.8B",
+    "license": "apache-2.0",
+    "torrent": "models/recursivesi/flint/flint.torrent"
+  },
+  {
+    "id": "WeiboAI/VibeThinker-3B",
+    "size": "6.2 GB",
+    "parameters": "3.1B",
+    "license": "mit",
+    "torrent": "models/weiboai/vibethinker-3b/VibeThinker-3B.torrent"
   },
   {
     "id": "openbmb/MiniCPM-OCR-1.0",
@@ -714,137 +546,18 @@
     "torrent": "models/openbmb/minicpm-ocr-1.0/MiniCPM-OCR-1.0.torrent"
   },
   {
-    "id": "Aleph-Alpha/Bienenelfe-1",
-    "size": "78.9 GB",
-    "parameters": "78.1B",
+    "id": "openbmb/MiniCPM5-2B",
+    "size": "5 GB",
+    "parameters": "2.5B",
     "license": "apache-2.0",
-    "torrent": "models/aleph-alpha/kolibri-1/Kolibri-1.torrent"
+    "torrent": "models/openbmb/minicpm5-2b/MiniCPM5-2B.torrent"
   },
   {
-    "id": "vllm-sr/d3",
-    "size": "52.2 GB",
-    "parameters": "26.1B",
+    "id": "google-bert/bert-base-uncased",
+    "size": "3.5 GB",
+    "parameters": "110.1M",
     "license": "apache-2.0",
-    "torrent": "models/vllm-sr/d3/d3.torrent"
-  },
-  {
-    "id": "speridlabs/iris-3b",
-    "size": "41.9 GB",
-    "parameters": "3B",
-    "license": "apache-2.0",
-    "torrent": "models/speridlabs/iris-3b/iris-3b.torrent"
-  },
-  {
-    "id": "BugTraceAI/BugTraceAI-CORE-Ultra-27B-Q6",
-    "size": "22.1 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/bugtraceai/bugtraceai-core-ultra-27b-q6/BugTraceAI-CORE-Ultra-27B-Q6.torrent"
-  },
-  {
-    "id": "Qwen/Qwen-AgentWorld-35B-A3B",
-    "size": "69.3 GB",
-    "parameters": "34.7B",
-    "license": "apache-2.0",
-    "torrent": "models/qwen/qwen-agentworld-35b-a3b/Qwen-AgentWorld-35B-A3B.torrent"
-  },
-  {
-    "id": "tencent/Hy-Memory-30B-A3B",
-    "size": "60.1 GB",
-    "parameters": "30.1B",
-    "license": "apache-2.0",
-    "torrent": "models/tencent/hy-memory-30b-a3b/Hy-Memory-30B-A3B.torrent"
-  },
-  {
-    "id": "tencent/Qwen3.8-27B-DSpine-b16",
-    "size": "4.1 GB",
-    "parameters": "2B",
-    "license": "apache-2.0",
-    "torrent": "models/tencent/qwen3.8-27b-dspine-b16/Qwen3.8-27B-DSpine-b16.torrent"
-  },
-  {
-    "id": "prism-ml/Ternary-Bonsai-2-27B-mlx-2bit",
-    "size": "8.6 GB",
-    "parameters": "27.4B",
-    "license": "apache-2.0",
-    "torrent": "models/prism-ml/ternary-bonsai-2-27b-mlx-2bit/Ternary-Bonsai-2-27B-mlx-2bit.torrent"
-  },
-  {
-    "id": "prism-ml/Ternary-Bonsai-27B-gguf",
-    "size": "86.5 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/prism-ml/ternary-bonsai-27b-gguf/Ternary-Bonsai-27B-gguf.torrent"
-  },
-  {
-    "id": "prism-ml/Bonsai-27B-gguf",
-    "size": "68.3 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/prism-ml/bonsai-27b-gguf/Bonsai-27B-gguf.torrent"
-  },
-  {
-    "id": "XingChen-AGI/Xing4.0-29B-A4B",
-    "size": "62.4 GB",
-    "parameters": "31.2B",
-    "license": "apache-2.0",
-    "torrent": "models/xingchen-agi/xing4.0-29b-a4b/Xing4.0-29B-A4B.torrent"
-  },
-  {
-    "id": "microsoft/VibeVoice-ASR-BitNet",
-    "size": "13 GB",
-    "parameters": "322.6M",
-    "license": "mit",
-    "torrent": "models/microsoft/vibevoice-asr-bitnet/VibeVoice-ASR-BitNet.torrent"
-  },
-  {
-    "id": "ibm-granite/granite-4.2-30b",
-    "size": "58.6 GB",
-    "parameters": "29.3B",
-    "license": "apache-2.0",
-    "torrent": "models/ibm-granite/granite-4.2-30b/granite-4.2-30b.torrent"
-  },
-  {
-    "id": "ATH-MaaS/OvisOCR2",
-    "size": "1.7 GB",
-    "parameters": "853M",
-    "license": "apache-2.0",
-    "torrent": "models/ath-maas/ovisocr2/OvisOCR2.torrent"
-  },
-  {
-    "id": "deepgrove/maple-preview",
-    "size": "40.4 GB",
-    "parameters": "20.2B",
-    "license": "mit",
-    "torrent": "models/deepgrove/maple-preview/maple-preview.torrent"
-  },
-  {
-    "id": "Comfy-Org/MiniMax-Music-3",
-    "size": "61.8 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/comfy-org/minimax-music-3/MiniMax-Music-3.torrent"
-  },
-  {
-    "id": "Wan-AI/Wan-Dancer-14B",
-    "size": "85.7 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/wan-ai/wan-dancer-14b/Wan-Dancer-14B.torrent"
-  },
-  {
-    "id": "SupersonicLabs/Julia-1",
-    "size": "612.7 MB",
-    "parameters": "144.3M",
-    "license": "apache-2.0",
-    "torrent": "models/supersoniclabs/julia-1/Julia-1.torrent"
-  },
-  {
-    "id": "inclusionAI/Ming-Image-0.1-Design",
-    "size": "52.9 GB",
-    "parameters": "6.2B",
-    "license": "mit",
-    "torrent": "models/inclusionai/ming-image-0.1-design/Ming-Image-0.1-Design.torrent"
+    "torrent": "models/google-bert/bert-base-uncased/bert-base-uncased.torrent"
   },
   {
     "id": "empero-ai/Qwythos-9B-v2-GGUF",
@@ -854,18 +567,361 @@
     "torrent": "models/empero-ai/qwythos-9b-v2-gguf/Qwythos-9B-v2-GGUF.torrent"
   },
   {
-    "id": "DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED",
+    "id": "BugTraceAI/BugTraceAI-CORE-Ultra-27B-Q6",
+    "size": "22.1 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/bugtraceai/bugtraceai-core-ultra-27b-q6/BugTraceAI-CORE-Ultra-27B-Q6.torrent"
+  },
+  {
+    "id": "Cactus-Compute/whistle",
+    "size": "458.2 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/cactus-compute/whistle/whistle.torrent"
+  },
+  {
+    "id": "Contrastive-LM/CLM-v0.1-8B",
+    "size": "75.8 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/contrastive-lm/clm-v0.1-8b/CLM-v0.1-8B.torrent"
+  },
+  {
+    "id": "ornith-ai/Ornith-1.5-35B-A3B",
+    "size": "71.9 GB",
+    "parameters": "36B",
+    "license": "mit",
+    "torrent": "models/ornith-ai/ornith-1.5-35b-a3b/Ornith-1.5-35B-A3B.torrent"
+  },
+  {
+    "id": "drbaph/MiniMax-H3-Turbo-Lora-ComfyUI",
+    "size": "30.2 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/drbaph/minimax-h3-turbo-lora-comfyui/MiniMax-H3-Turbo-Lora-ComfyUI.torrent"
+  },
+  {
+    "id": "Qwen/Qwen3.8-27B-FP8",
+    "size": "30.9 GB",
+    "parameters": "27.8B",
+    "license": "apache-2.0",
+    "torrent": "models/qwen/qwen3.8-27b-fp8/Qwen3.8-27B-FP8.torrent"
+  },
+  {
+    "id": "prism-ml/Bonsai-27B-gguf",
+    "size": "68.3 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/prism-ml/bonsai-27b-gguf/Bonsai-27B-gguf.torrent"
+  },
+  {
+    "id": "fastino/GLiNER2.5-Decide",
+    "size": "2 GB",
+    "parameters": "486.4M",
+    "license": "apache-2.0",
+    "torrent": "models/fastino/gliner2.5-decide/GLiNER2.5-Decide.torrent"
+  },
+  {
+    "id": "empero-ai/Qwythos-9B-Claude-Mythos-5-1M",
     "size": "18.8 GB",
     "parameters": "9.4B",
     "license": "apache-2.0",
-    "torrent": "models/davidau/qwen3.5-9b-claude-4.6-highiq-thinking-heretic-uncensored/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED.torrent"
+    "torrent": "models/empero-ai/qwythos-9b-claude-mythos-5-1m/Qwythos-9B-Claude-Mythos-5-1M.torrent"
   },
   {
-    "id": "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
-    "size": "24 GB",
-    "parameters": "12B",
+    "id": "mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF",
+    "size": "115.6 GB",
+    "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/huihui-ai/huihui-gemma-4-12b-coder-fable5-composer2.5-v1-abliterated/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.torrent"
+    "torrent": "models/mradermacher/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic-i1-gguf/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-i1-GGUF.torrent"
+  },
+  {
+    "id": "ethanfel/Qwen3-VL-32B-Ultra-Heretic-H3-ComfyUI-INT8-ConvRot",
+    "size": "128.9 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/ethanfel/qwen3-vl-32b-ultra-heretic-minimax-h3-comfyui-int8-convrot/Qwen3-VL-32B-Ultra-Heretic-MiniMax-H3-ComfyUI-INT8-ConvRot.torrent"
+  },
+  {
+    "id": "yuxinlu1/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF",
+    "size": "40.8 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/yuxinlu1/gemma-4-12b-coder-fable5-composer2.5-v1-gguf/gemma-4-12B-coder-fable5-composer2.5-v1-GGUF.torrent"
+  },
+  {
+    "id": "mistralai/Shieldstral-1.0-3B",
+    "size": "15.4 GB",
+    "parameters": "3.8B",
+    "license": "apache-2.0",
+    "torrent": "models/mistralai/shieldstral-1.0-3b/Shieldstral-1.0-3B.torrent"
+  },
+  {
+    "id": "mistralai/Leanstral-1.5-119B-A6B",
+    "size": "121 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/mistralai/leanstral-1.5-119b-a6b/Leanstral-1.5-119B-A6B.torrent"
+  },
+  {
+    "id": "RadixArk/DaisyRose-27B",
+    "size": "55.6 GB",
+    "parameters": "27.8B",
+    "license": "apache-2.0",
+    "torrent": "models/radixark/daisyrose-27b/DaisyRose-27B.torrent"
+  },
+  {
+    "id": "SupersonicLabs/Julia-1",
+    "size": "612.7 MB",
+    "parameters": "144.3M",
+    "license": "apache-2.0",
+    "torrent": "models/supersoniclabs/julia-1/Julia-1.torrent"
+  },
+  {
+    "id": "sensenova/SenseNova-U1.5-8B-MoT",
+    "size": "35.1 GB",
+    "parameters": "17.5B",
+    "license": "apache-2.0",
+    "torrent": "models/sensenova/sensenova-u1.5-8b-mot/SenseNova-U1.5-8B-MoT.torrent"
+  },
+  {
+    "id": "NousResearch/Arete-27B",
+    "size": "54.7 GB",
+    "parameters": "27.4B",
+    "license": "apache-2.0",
+    "torrent": "models/nousresearch/arete-27b/Arete-27B.torrent"
+  },
+  {
+    "id": "xiaomi-research/Xiaomi-OCR-0",
+    "size": "1.8 GB",
+    "parameters": "873.4M",
+    "license": "apache-2.0",
+    "torrent": "models/xiaomi-research/xiaomi-ocr-0/Xiaomi-OCR-0.torrent"
+  },
+  {
+    "id": "Kwaipilot/KAT-Coder-V2.5-Dev",
+    "size": "69.4 GB",
+    "parameters": "34.7B",
+    "license": "apache-2.0",
+    "torrent": "models/kwaipilot/kat-coder-v2.5-dev/KAT-Coder-V2.5-Dev.torrent"
+  },
+  {
+    "id": "Qwen/Qwen-AgentWorld-35B-A3B",
+    "size": "69.3 GB",
+    "parameters": "34.7B",
+    "license": "apache-2.0",
+    "torrent": "models/qwen/qwen-agentworld-35b-a3b/Qwen-AgentWorld-35B-A3B.torrent"
+  },
+  {
+    "id": "Cloudflare/clef-flash",
+    "size": "19.1 GB",
+    "parameters": "9.4B",
+    "license": "apache-2.0",
+    "torrent": "models/cloudflare/clef-flash/clef-flash.torrent"
+  },
+  {
+    "id": "sensenova/SenseNova-Loop-9B",
+    "size": "19.4 GB",
+    "parameters": "9.7B",
+    "license": "apache-2.0",
+    "torrent": "models/sensenova/sensenova-loop-9b/SenseNova-Loop-9B.torrent"
+  },
+  {
+    "id": "eric-venti-seeds/Sun-Direction-Lora-Flux2Klein9B",
+    "size": "412.8 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/eric-venti-seeds/sun-direction-lora-flux2klein9b/Sun-Direction-Lora-Flux2Klein9B.torrent"
+  },
+  {
+    "id": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+    "size": "23.5 GB",
+    "parameters": "18.7B",
+    "license": "apache-2.0",
+    "torrent": "models/nvidia/qwen3.6-35b-a3b-nvfp4/Qwen3.6-35B-A3B-NVFP4.torrent"
+  },
+  {
+    "id": "IFM/PAN2",
+    "size": "86.2 GB",
+    "parameters": "29.2B",
+    "license": "apache-2.0",
+    "torrent": "models/ifm/pan2/PAN2.torrent"
+  },
+  {
+    "id": "IFM/K2-Horizon-MoVA-36B-A4B",
+    "size": "74.9 GB",
+    "parameters": "37.4B",
+    "license": "apache-2.0",
+    "torrent": "models/ifm/k2-horizon-mova-36b-a4b/K2-Horizon-MoVA-36B-A4B.torrent"
+  },
+  {
+    "id": "ibm-granite/granite-4.2-30b",
+    "size": "58.6 GB",
+    "parameters": "29.3B",
+    "license": "apache-2.0",
+    "torrent": "models/ibm-granite/granite-4.2-30b/granite-4.2-30b.torrent"
+  },
+  {
+    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
+    "size": "659.8 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/harness-hub/qwen3.8-27b-pi-adapted/Qwen3.8-27B-pi-adapted.torrent"
+  },
+  {
+    "id": "n4ze3m/tiny-voca",
+    "size": "112.9 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/n4ze3m/tiny-voca/tiny-voca.torrent"
+  },
+  {
+    "id": "vllm-sr/d3",
+    "size": "52.2 GB",
+    "parameters": "26.1B",
+    "license": "apache-2.0",
+    "torrent": "models/vllm-sr/d3/d3.torrent"
+  },
+  {
+    "id": "Aleph-Alpha/Bienenelfe-1",
+    "size": "78.9 GB",
+    "parameters": "78.1B",
+    "license": "apache-2.0",
+    "torrent": "models/aleph-alpha/kolibri-1/Kolibri-1.torrent"
+  },
+  {
+    "id": "bottlecapai/ThinkingCap-Qwen3.6-27B",
+    "size": "55.6 GB",
+    "parameters": "27.4B",
+    "license": "apache-2.0",
+    "torrent": "models/bottlecapai/thinkingcap-qwen3.6-27b/ThinkingCap-Qwen3.6-27B.torrent"
+  },
+  {
+    "id": "AlexWortega/openjev",
+    "size": "106.9 GB",
+    "parameters": "",
+    "license": "mit",
+    "torrent": "models/alexwortega/openjev/openjev.torrent"
+  },
+  {
+    "id": "sensenova/SenseNova-Loop-9B-Preview",
+    "size": "19.4 GB",
+    "parameters": "9.7B",
+    "license": "apache-2.0",
+    "torrent": "models/sensenova/sensenova-loop-9b-preview/SenseNova-Loop-9B-Preview.torrent"
+  },
+  {
+    "id": "inclusionAI/Ming-Image-0.1-Design",
+    "size": "52.9 GB",
+    "parameters": "6.2B",
+    "license": "mit",
+    "torrent": "models/inclusionai/ming-image-0.1-design/Ming-Image-0.1-Design.torrent"
+  },
+  {
+    "id": "inclusionAI/Ling-3.0-tiny",
+    "size": "15.8 GB",
+    "parameters": "7.9B",
+    "license": "mit",
+    "torrent": "models/inclusionai/ling-3.0-tiny/Ling-3.0-tiny.torrent"
+  },
+  {
+    "id": "InternScience/Agents-A1",
+    "size": "70.3 GB",
+    "parameters": "35.1B",
+    "license": "apache-2.0",
+    "torrent": "models/internscience/agents-a1/Agents-A1.torrent"
+  },
+  {
+    "id": "unsloth/Qwen3.8-27B-NVFP4",
+    "size": "23.4 GB",
+    "parameters": "19.9B",
+    "license": "apache-2.0",
+    "torrent": "models/unsloth/qwen3.8-27b-nvfp4/Qwen3.8-27B-NVFP4.torrent"
+  },
+  {
+    "id": "microsoft/Fara1.5-27B",
+    "size": "54.7 GB",
+    "parameters": "27.4B",
+    "license": "mit",
+    "torrent": "models/microsoft/fara1.5-27b/Fara1.5-27B.torrent"
+  },
+  {
+    "id": "microsoft/Mage-VL-Cowork",
+    "size": "9.5 GB",
+    "parameters": "4.7B",
+    "license": "apache-2.0",
+    "torrent": "models/microsoft/mage-vl-cowork/Mage-VL-Cowork.torrent"
+  },
+  {
+    "id": "deepgrove/maple-preview",
+    "size": "40.4 GB",
+    "parameters": "20.2B",
+    "license": "mit",
+    "torrent": "models/deepgrove/maple-preview/maple-preview.torrent"
+  },
+  {
+    "id": "ornith-ai/Ornith-1.0-9B",
+    "size": "18.8 GB",
+    "parameters": "1.5M",
+    "license": "mit",
+    "torrent": "models/deepreinforce-ai/ornith-1.0-9b/Ornith-1.0-9B.torrent"
+  },
+  {
+    "id": "XYZAILab/XYZ-Aquila-mini",
+    "size": "70.2 GB",
+    "parameters": "35.1B",
+    "license": "apache-2.0",
+    "torrent": "models/xyzailab/xyz-aquila-mini/XYZ-Aquila-mini.torrent"
+  },
+  {
+    "id": "owensong/Inflect-Micro-v2",
+    "size": "67 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/owensong/inflect-micro-v2/Inflect-Micro-v2.torrent"
+  },
+  {
+    "id": "prism-ml/Bonsai-27B-mlx-1bit",
+    "size": "5.2 GB",
+    "parameters": "1.7B",
+    "license": "apache-2.0",
+    "torrent": "models/prism-ml/bonsai-27b-mlx-1bit/Bonsai-27B-mlx-1bit.torrent"
+  },
+  {
+    "id": "openbmb/MiniCPM5-2B-GGUF",
+    "size": "9.3 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/openbmb/minicpm5-2b-gguf/MiniCPM5-2B-GGUF.torrent"
+  },
+  {
+    "id": "ATH-MaaS/OvisOCR2",
+    "size": "1.7 GB",
+    "parameters": "853M",
+    "license": "apache-2.0",
+    "torrent": "models/ath-maas/ovisocr2/OvisOCR2.torrent"
+  },
+  {
+    "id": "tencent/AuK",
+    "size": "6.8 GB",
+    "parameters": "",
+    "license": "mit",
+    "torrent": "models/tencent/auk/AuK.torrent"
+  },
+  {
+    "id": "tencent/Hy-Memory-30B-A3B",
+    "size": "60.1 GB",
+    "parameters": "30.1B",
+    "license": "apache-2.0",
+    "torrent": "models/tencent/hy-memory-30b-a3b/Hy-Memory-30B-A3B.torrent"
+  },
+  {
+    "id": "Comfy-Org/MiniMax-Music-3",
+    "size": "61.8 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/comfy-org/minimax-music-3/MiniMax-Music-3.torrent"
   },
   {
     "id": "lodestones/Kroma",
@@ -873,6 +929,13 @@
     "parameters": "",
     "license": "other",
     "torrent": "models/lodestones/kroma/Kroma.torrent"
+  },
+  {
+    "id": "xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic",
+    "size": "19.3 GB",
+    "parameters": "9.4B",
+    "license": "apache-2.0",
+    "torrent": "models/xtools-at/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.torrent"
   },
   {
     "id": "openbmb/MiniCPM-V-4.7-35B-A3B",
@@ -889,13 +952,6 @@
     "torrent": "models/edge0/edge0-35b-a3b-preview/Edge0-35B-A3B-preview.torrent"
   },
   {
-    "id": "openbmb/MiniCPM-V-4.7-1B",
-    "size": "3.1 GB",
-    "parameters": "1.6B",
-    "license": "apache-2.0",
-    "torrent": "models/openbmb/minicpm-v-4.7-1b/MiniCPM-V-4.7-1B.torrent"
-  },
-  {
     "id": "XingChen-AGI/TeleOCR",
     "size": "2.8 GB",
     "parameters": "1.4B",
@@ -910,6 +966,13 @@
     "torrent": "models/adventists-ai/sophon-realtime-v1/Sophon-Realtime-v1.torrent"
   },
   {
+    "id": "TokenRhythm/NeoHorse-1-4B",
+    "size": "8.4 GB",
+    "parameters": "4.2B",
+    "license": "apache-2.0",
+    "torrent": "models/tokenrhythm/neohorse-1-4b/NeoHorse-1-4B.torrent"
+  },
+  {
     "id": "XingChen-AGI/TeleOCR",
     "size": "2.8 GB",
     "parameters": "1.4B",
@@ -917,109 +980,18 @@
     "torrent": "models/stardoc-ai/teleocr/TeleOCR.torrent"
   },
   {
-    "id": "XHToken/Spark-X2.5-4B",
-    "size": "8.2 GB",
-    "parameters": "4.1B",
-    "license": "apache-2.0",
-    "torrent": "models/xhtoken/spark-x2.5-4b/Spark-X2.5-4B.torrent"
-  },
-  {
-    "id": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-Thinking-GGUF",
-    "size": "4.8 GB",
-    "parameters": "",
-    "license": "apache-2.0",
-    "torrent": "models/gnlolot/minicpm5-1b-claude-opus-fable5-thinking-gguf/MiniCPM5-1B-Claude-Opus-Fable5-Thinking-GGUF.torrent"
-  },
-  {
-    "id": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-Thinking",
-    "size": "2.2 GB",
-    "parameters": "1.1B",
-    "license": "apache-2.0",
-    "torrent": "models/gnlolot/minicpm5-1b-claude-opus-fable5-thinking/MiniCPM5-1B-Claude-Opus-Fable5-Thinking.torrent"
-  },
-  {
-    "id": "AliesTaha/fable-traces",
-    "size": "8.1 GB",
-    "parameters": "4B",
-    "license": "apache-2.0",
-    "torrent": "models/aliestaha/fable-traces/fable-traces.torrent"
-  },
-  {
-    "id": "Edge0/Audio8-ASR-Infinite",
-    "size": "8.2 GB",
-    "parameters": "4.1B",
-    "license": "apache-2.0",
-    "torrent": "models/edge0/audio8-asr-infinite/Audio8-ASR-Infinite.torrent"
-  },
-  {
-    "id": "unsloth/Qwen3.8-27B-NVFP4",
-    "size": "23.4 GB",
-    "parameters": "19.9B",
-    "license": "apache-2.0",
-    "torrent": "models/unsloth/qwen3.8-27b-nvfp4/Qwen3.8-27B-NVFP4.torrent"
-  },
-  {
-    "id": "XYZAILab/XYZ-Aquila-mini",
-    "size": "70.2 GB",
-    "parameters": "35.1B",
-    "license": "apache-2.0",
-    "torrent": "models/xyzailab/xyz-aquila-mini/XYZ-Aquila-mini.torrent"
-  },
-  {
-    "id": "ornith-ai/Ornith-1.0-9B",
-    "size": "18.8 GB",
-    "parameters": "1.5M",
-    "license": "mit",
-    "torrent": "models/deepreinforce-ai/ornith-1.0-9b/Ornith-1.0-9B.torrent"
-  },
-  {
-    "id": "ornith-ai/Ornith-1.0-9B-GGUF",
-    "size": "46.9 GB",
-    "parameters": "",
-    "license": "mit",
-    "torrent": "models/deepreinforce-ai/ornith-1.0-9b-gguf/Ornith-1.0-9B-GGUF.torrent"
-  },
-  {
-    "id": "nineninesix/gepard-1.0",
-    "size": "1.1 GB",
-    "parameters": "555.7M",
-    "license": "apache-2.0",
-    "torrent": "models/nineninesix/gepard-1.0/gepard-1.0.torrent"
-  },
-  {
-    "id": "migtissera/Tess-4-27B",
-    "size": "55.6 GB",
-    "parameters": "27.8B",
-    "license": "apache-2.0",
-    "torrent": "models/migtissera/tess-4-27b/Tess-4-27B.torrent"
-  },
-  {
-    "id": "distilbert/distilbert-base-uncased",
-    "size": "1.5 GB",
-    "parameters": "67M",
-    "license": "apache-2.0",
-    "torrent": "models/distilbert/distilbert-base-uncased/distilbert-base-uncased.torrent"
-  },
-  {
-    "id": "Kwaipilot/KAT-Coder-V2.5-Dev",
-    "size": "69.4 GB",
-    "parameters": "34.7B",
-    "license": "apache-2.0",
-    "torrent": "models/kwaipilot/kat-coder-v2.5-dev/KAT-Coder-V2.5-Dev.torrent"
-  },
-  {
-    "id": "apodex/Apodex-1.1-mini",
+    "id": "autotrust/AutoTrust-Decider-Pro-35B",
     "size": "71.9 GB",
     "parameters": "36B",
     "license": "apache-2.0",
-    "torrent": "models/apodex/apodex-1.1-mini/Apodex-1.1-mini.torrent"
+    "torrent": "models/autotrust/jev-35b/JEV-35B.torrent"
   },
   {
-    "id": "LoyalAI/Underdog-Saluki-27B-1.0",
-    "size": "9.5 GB",
-    "parameters": "",
-    "license": "cc-by-nc-4.0",
-    "torrent": "models/conwayresearch/underdog-saluki-27b-1.0/Underdog-Saluki-27B-1.0.torrent"
+    "id": "HuggingFaceBio/Carbon-X",
+    "size": "29.7 GB",
+    "parameters": "14.8B",
+    "license": "apache-2.0",
+    "torrent": "models/huggingfacebio/carbon-x/Carbon-X.torrent"
   },
   {
     "id": "empero-ai/Qwen3.8-27B-Ridge-GGUF",
@@ -1029,67 +1001,18 @@
     "torrent": "models/empero-ai/qwen3.8-27b-ridge-gguf/Qwen3.8-27B-Ridge-GGUF.torrent"
   },
   {
-    "id": "TokenRhythm/NeoHorse-1-4B",
-    "size": "8.4 GB",
-    "parameters": "4.2B",
+    "id": "XHToken/Spark-X2.5-4B",
+    "size": "8.2 GB",
+    "parameters": "4.1B",
     "license": "apache-2.0",
-    "torrent": "models/tokenrhythm/neohorse-1-4b/NeoHorse-1-4B.torrent"
+    "torrent": "models/xhtoken/spark-x2.5-4b/Spark-X2.5-4B.torrent"
   },
   {
-    "id": "sensenova/SenseNova-U1.5-8B-MoT",
-    "size": "35.1 GB",
-    "parameters": "17.5B",
-    "license": "apache-2.0",
-    "torrent": "models/sensenova/sensenova-u1.5-8b-mot/SenseNova-U1.5-8B-MoT.torrent"
-  },
-  {
-    "id": "sensenova/SenseNova-Loop-9B-Preview",
-    "size": "19.4 GB",
-    "parameters": "9.7B",
-    "license": "apache-2.0",
-    "torrent": "models/sensenova/sensenova-loop-9b-preview/SenseNova-Loop-9B-Preview.torrent"
-  },
-  {
-    "id": "microsoft/Mage-VL-Cowork",
-    "size": "9.5 GB",
-    "parameters": "4.7B",
-    "license": "apache-2.0",
-    "torrent": "models/microsoft/mage-vl-cowork/Mage-VL-Cowork.torrent"
-  },
-  {
-    "id": "microsoft/Fara1.5-27B",
-    "size": "54.7 GB",
-    "parameters": "27.4B",
-    "license": "mit",
-    "torrent": "models/microsoft/fara1.5-27b/Fara1.5-27B.torrent"
-  },
-  {
-    "id": "nex-agi/Nex-N2.5-mini",
-    "size": "70.2 GB",
-    "parameters": "35.1B",
-    "license": "apache-2.0",
-    "torrent": "models/nex-agi/nex-n2.5-mini/Nex-N2.5-mini.torrent"
-  },
-  {
-    "id": "WeiboAI/VibeThinker-3B",
-    "size": "6.2 GB",
-    "parameters": "3.1B",
-    "license": "mit",
-    "torrent": "models/weiboai/vibethinker-3b/VibeThinker-3B.torrent"
-  },
-  {
-    "id": "eric-venti-seeds/Sun-Direction-Lora-Flux2Klein9B",
-    "size": "412.8 MB",
+    "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
+    "size": "26.3 GB",
     "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/eric-venti-seeds/sun-direction-lora-flux2klein9b/Sun-Direction-Lora-Flux2Klein9B.torrent"
-  },
-  {
-    "id": "Diffuspace/Clover-35B-A3B-Preview",
-    "size": "69.3 GB",
-    "parameters": "34.7B",
-    "license": "apache-2.0",
-    "torrent": "models/diffuspace/clover-35b-a3b-preview/Clover-35B-A3B-Preview.torrent"
+    "torrent": "models/nari-labs/qwen3.8-27b-nariq-gguf/Qwen3.8-27B-NariQ-GGUF.torrent"
   },
   {
     "id": "nvidia/Qwen3.6-27B-NVFP4",
@@ -1099,60 +1022,39 @@
     "torrent": "models/nvidia/qwen3.6-27b-nvfp4/Qwen3.6-27B-NVFP4.torrent"
   },
   {
-    "id": "Edge0/Audio8-TTS-Preview-0.6b",
-    "size": "2.6 GB",
-    "parameters": "601.2M",
-    "license": "apache-2.0",
-    "torrent": "models/audio8/audio8-tts-preview-0.6b/Audio8-TTS-Preview-0.6b.torrent"
-  },
-  {
-    "id": "AlexWortega/openjev",
-    "size": "106.9 GB",
-    "parameters": "",
-    "license": "mit",
-    "torrent": "models/alexwortega/openjev/openjev.torrent"
-  },
-  {
-    "id": "EschaLabs/Qwen3.6-35B-A3B-Escha-W2",
-    "size": "12.3 GB",
-    "parameters": "7.3B",
-    "license": "apache-2.0",
-    "torrent": "models/eschalabs/qwen3.6-35b-a3b-escha-w2/Qwen3.6-35B-A3B-Escha-W2.torrent"
-  },
-  {
-    "id": "InternScience/Sage-A1.5",
-    "size": "71.9 GB",
-    "parameters": "36B",
-    "license": "apache-2.0",
-    "torrent": "models/internscience/sage-a1.5/Sage-A1.5.torrent"
-  },
-  {
-    "id": "InternScience/Agents-A1",
-    "size": "70.3 GB",
-    "parameters": "35.1B",
-    "license": "apache-2.0",
-    "torrent": "models/internscience/agents-a1/Agents-A1.torrent"
-  },
-  {
-    "id": "owensong/Inflect-Micro-v2",
-    "size": "67 MB",
+    "id": "harshatheg/Qwen-2.5-1B-RLCD",
+    "size": "132 KB",
     "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/owensong/inflect-micro-v2/Inflect-Micro-v2.torrent"
+    "torrent": "models/harshatheg/qwen-2.5-1b-rlcd/Qwen-2.5-1B-RLCD.torrent"
   },
   {
-    "id": "owensong/Inflect-Nano-v2",
-    "size": "45.4 MB",
-    "parameters": "",
+    "id": "nineninesix/gepard-1.0",
+    "size": "1.1 GB",
+    "parameters": "555.7M",
     "license": "apache-2.0",
-    "torrent": "models/owensong/inflect-nano-v2/Inflect-Nano-v2.torrent"
+    "torrent": "models/nineninesix/gepard-1.0/gepard-1.0.torrent"
   },
   {
-    "id": "Agnes-AI/Agnes-3.0-Flash",
-    "size": "66.2 GB",
-    "parameters": "33.1B",
+    "id": "Edge0/Audio8-ASR-Infinite",
+    "size": "8.2 GB",
+    "parameters": "4.1B",
     "license": "apache-2.0",
-    "torrent": "models/agnes-ai/agnes-3.0-flash/Agnes-3.0-Flash.torrent"
+    "torrent": "models/edge0/audio8-asr-infinite/Audio8-ASR-Infinite.torrent"
+  },
+  {
+    "id": "speridlabs/iris-3b",
+    "size": "41.9 GB",
+    "parameters": "3B",
+    "license": "apache-2.0",
+    "torrent": "models/speridlabs/iris-3b/iris-3b.torrent"
+  },
+  {
+    "id": "distilbert/distilbert-base-uncased",
+    "size": "1.5 GB",
+    "parameters": "67M",
+    "license": "apache-2.0",
+    "torrent": "models/distilbert/distilbert-base-uncased/distilbert-base-uncased.torrent"
   },
   {
     "id": "autotrust/GEV-26B-Decide",
@@ -1169,18 +1071,123 @@
     "torrent": "models/autotrust/jev-27b-vl/JEV-27B-VL.torrent"
   },
   {
-    "id": "autotrust/AutoTrust-Decider-Pro-35B",
+    "id": "InternScience/Sage-A1.5",
     "size": "71.9 GB",
     "parameters": "36B",
     "license": "apache-2.0",
-    "torrent": "models/autotrust/jev-35b/JEV-35B.torrent"
+    "torrent": "models/internscience/sage-a1.5/Sage-A1.5.torrent"
   },
   {
-    "id": "bottlecapai/ThinkingCap-Qwen3.6-27B",
-    "size": "55.6 GB",
-    "parameters": "27.4B",
+    "id": "nex-agi/Nex-N2.5-mini",
+    "size": "70.2 GB",
+    "parameters": "35.1B",
     "license": "apache-2.0",
-    "torrent": "models/bottlecapai/thinkingcap-qwen3.6-27b/ThinkingCap-Qwen3.6-27B.torrent"
+    "torrent": "models/nex-agi/nex-n2.5-mini/Nex-N2.5-mini.torrent"
+  },
+  {
+    "id": "microsoft/Mage-VL",
+    "size": "10.8 GB",
+    "parameters": "4.7B",
+    "license": "apache-2.0",
+    "torrent": "models/microsoft/mage-vl/Mage-VL.torrent"
+  },
+  {
+    "id": "microsoft/VibeVoice-ASR-BitNet",
+    "size": "13 GB",
+    "parameters": "322.6M",
+    "license": "mit",
+    "torrent": "models/microsoft/vibevoice-asr-bitnet/VibeVoice-ASR-BitNet.torrent"
+  },
+  {
+    "id": "XingChen-AGI/Xing4.0-29B-A4B",
+    "size": "62.4 GB",
+    "parameters": "31.2B",
+    "license": "apache-2.0",
+    "torrent": "models/xingchen-agi/xing4.0-29b-a4b/Xing4.0-29B-A4B.torrent"
+  },
+  {
+    "id": "ornith-ai/Ornith-1.0-35B",
+    "size": "70.3 GB",
+    "parameters": "664.9K",
+    "license": "mit",
+    "torrent": "models/deepreinforce-ai/ornith-1.0-35b/Ornith-1.0-35B.torrent"
+  },
+  {
+    "id": "ornith-ai/Ornith-1.0-9B-GGUF",
+    "size": "46.9 GB",
+    "parameters": "",
+    "license": "mit",
+    "torrent": "models/deepreinforce-ai/ornith-1.0-9b-gguf/Ornith-1.0-9B-GGUF.torrent"
+  },
+  {
+    "id": "migtissera/Tess-4-27B",
+    "size": "55.6 GB",
+    "parameters": "27.8B",
+    "license": "apache-2.0",
+    "torrent": "models/migtissera/tess-4-27b/Tess-4-27B.torrent"
+  },
+  {
+    "id": "huihui-ai/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated",
+    "size": "24 GB",
+    "parameters": "12B",
+    "license": "apache-2.0",
+    "torrent": "models/huihui-ai/huihui-gemma-4-12b-coder-fable5-composer2.5-v1-abliterated/Huihui-gemma-4-12B-coder-fable5-composer2.5-v1-abliterated.torrent"
+  },
+  {
+    "id": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-Thinking-GGUF",
+    "size": "4.8 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/gnlolot/minicpm5-1b-claude-opus-fable5-thinking-gguf/MiniCPM5-1B-Claude-Opus-Fable5-Thinking-GGUF.torrent"
+  },
+  {
+    "id": "GnLOLot/MiniCPM5-1B-Claude-Opus-Fable5-Thinking",
+    "size": "2.2 GB",
+    "parameters": "1.1B",
+    "license": "apache-2.0",
+    "torrent": "models/gnlolot/minicpm5-1b-claude-opus-fable5-thinking/MiniCPM5-1B-Claude-Opus-Fable5-Thinking.torrent"
+  },
+  {
+    "id": "EschaLabs/Qwen3.6-35B-A3B-Escha-W2",
+    "size": "12.3 GB",
+    "parameters": "7.3B",
+    "license": "apache-2.0",
+    "torrent": "models/eschalabs/qwen3.6-35b-a3b-escha-w2/Qwen3.6-35B-A3B-Escha-W2.torrent"
+  },
+  {
+    "id": "Diffuspace/Clover-35B-A3B-Preview",
+    "size": "69.3 GB",
+    "parameters": "34.7B",
+    "license": "apache-2.0",
+    "torrent": "models/diffuspace/clover-35b-a3b-preview/Clover-35B-A3B-Preview.torrent"
+  },
+  {
+    "id": "AliesTaha/fable-traces",
+    "size": "8.1 GB",
+    "parameters": "4B",
+    "license": "apache-2.0",
+    "torrent": "models/aliestaha/fable-traces/fable-traces.torrent"
+  },
+  {
+    "id": "apodex/Apodex-1.1-mini",
+    "size": "71.9 GB",
+    "parameters": "36B",
+    "license": "apache-2.0",
+    "torrent": "models/apodex/apodex-1.1-mini/Apodex-1.1-mini.torrent"
+  },
+  {
+    "id": "owensong/Inflect-Nano-v2",
+    "size": "45.4 MB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/owensong/inflect-nano-v2/Inflect-Nano-v2.torrent"
+  },
+  {
+    "id": "z-lab/Qwen3.8-27B-DFlash2",
+    "size": "3.8 GB",
+    "parameters": "1.9B",
+    "license": "apache-2.0",
+    "torrent": "models/z-lab/qwen3.8-27b-dflash2/Qwen3.8-27B-DFlash2.torrent"
   },
   {
     "id": "endless-frontier/BigBang-v1",
@@ -1190,10 +1197,66 @@
     "torrent": "models/endless-frontier/bigbang-v1/BigBang-v1.torrent"
   },
   {
-    "id": "harshatheg/Qwen-2.5-1B-RLCD",
-    "size": "132 KB",
+    "id": "DavidAU/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED",
+    "size": "18.8 GB",
+    "parameters": "9.4B",
+    "license": "apache-2.0",
+    "torrent": "models/davidau/qwen3.5-9b-claude-4.6-highiq-thinking-heretic-uncensored/Qwen3.5-9B-Claude-4.6-HighIQ-THINKING-HERETIC-UNCENSORED.torrent"
+  },
+  {
+    "id": "Agnes-AI/Agnes-3.0-Flash",
+    "size": "66.2 GB",
+    "parameters": "33.1B",
+    "license": "apache-2.0",
+    "torrent": "models/agnes-ai/agnes-3.0-flash/Agnes-3.0-Flash.torrent"
+  },
+  {
+    "id": "prism-ml/Ternary-Bonsai-27B-gguf",
+    "size": "86.5 GB",
     "parameters": "",
     "license": "apache-2.0",
-    "torrent": "models/harshatheg/qwen-2.5-1b-rlcd/Qwen-2.5-1B-RLCD.torrent"
+    "torrent": "models/prism-ml/ternary-bonsai-27b-gguf/Ternary-Bonsai-27B-gguf.torrent"
+  },
+  {
+    "id": "prism-ml/Ternary-Bonsai-2-27B-mlx-2bit",
+    "size": "8.6 GB",
+    "parameters": "27.4B",
+    "license": "apache-2.0",
+    "torrent": "models/prism-ml/ternary-bonsai-2-27b-mlx-2bit/Ternary-Bonsai-2-27B-mlx-2bit.torrent"
+  },
+  {
+    "id": "Edge0/Audio8-TTS-Preview-0.6b",
+    "size": "2.6 GB",
+    "parameters": "601.2M",
+    "license": "apache-2.0",
+    "torrent": "models/audio8/audio8-tts-preview-0.6b/Audio8-TTS-Preview-0.6b.torrent"
+  },
+  {
+    "id": "openbmb/MiniCPM-RobotManip",
+    "size": "3.6 GB",
+    "parameters": "1.5B",
+    "license": "apache-2.0",
+    "torrent": "models/openbmb/minicpm-robotmanip/MiniCPM-RobotManip.torrent"
+  },
+  {
+    "id": "openbmb/MiniCPM-V-4.7-1B",
+    "size": "3.1 GB",
+    "parameters": "1.6B",
+    "license": "apache-2.0",
+    "torrent": "models/openbmb/minicpm-v-4.7-1b/MiniCPM-V-4.7-1B.torrent"
+  },
+  {
+    "id": "tencent/Qwen3.8-27B-DSpine-b16",
+    "size": "4.1 GB",
+    "parameters": "2B",
+    "license": "apache-2.0",
+    "torrent": "models/tencent/qwen3.8-27b-dspine-b16/Qwen3.8-27B-DSpine-b16.torrent"
+  },
+  {
+    "id": "Wan-AI/Wan-Dancer-14B",
+    "size": "85.7 GB",
+    "parameters": "",
+    "license": "apache-2.0",
+    "torrent": "models/wan-ai/wan-dancer-14b/Wan-Dancer-14B.torrent"
   }
 ]
